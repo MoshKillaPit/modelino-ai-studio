@@ -1,0 +1,14 @@
+/work/
+/node_modules/
+__pycache__/
+*.py[cod]
+*.dpapi
+*.log
+*.sqlite*
+.env*
+*.db
+*.exe
+/outputs/*
+!/outputs/Studio/
+/outputs/Studio/viewer.html
+/outputs/Studio/THREE-LICENSE.txt

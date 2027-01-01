@@ -1,0 +1,5 @@
+{
+  "name": "modelino-ai-studio",
+  "private": true,
+  "devDependencies": {"three": "0.160.1", "esbuild": "0.28.2"}
+}
